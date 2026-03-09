@@ -143,14 +143,6 @@ g++ mini_shell.cpp -o myshell
 
 ---
 
-## 👤 Author
-
-**Your Name**  
-B.E. Computer Science — Chitkara University  
-[GitHub](#) · [LinkedIn](#)
-
----
-
 ## 📄 License
 
 This project is open source and available under the [MIT License](LICENSE).
